@@ -1,0 +1,65 @@
+type,name,subtype,pet_pow,pet_skl,pet_def,pet_mgc,pet_hp,pet_spr,pet_chm,pet_lck,pet_sell_price_lucre,pet_sync_ability,pet_sync_type,cluster
+pet,Bloodsucker,Aerial,3.0,4.0,3.0,4.0,2.0,3.0,7.0,5.0,70.0,DEF: Confusion,DEF,0
+pet,Chocobo,Aerial,4.0,4.0,3.0,3.0,8.0,4.0,4.0,5.0,300.0,Status Recovery,SPECIAL,0
+pet,Cockatrice,Aerial,3.0,3.0,3.0,4.0,7.0,7.0,7.0,5.0,30.0,DEF: Petrification,DEF,0
+pet,Garuda,Aerial,8.0,8.0,7.0,4.0,10.0,4.0,4.0,5.0,500.0,ATTK: Aquatics,ATTK,1
+pet,Needlebeak,Aerial,3.0,4.0,2.0,3.0,2.0,4.0,3.0,5.0,50.0,DEF: Aerials,DEF,0
+pet,Big Baby,Aquatic,4.0,4.0,7.0,8.0,8.0,7.0,8.0,5.0,80.0,ATTK: Morphs,ATTK,0
+pet,Iffish,Aquatic,3.0,3.0,3.0,4.0,4.0,3.0,3.0,5.0,10.0,DEF: Aquatics,DEF,0
+pet,Pincher Crab,Aquatic,4.0,4.0,4.0,3.0,4.0,2.0,2.0,5.0,15.0,DEF: Sleep,DEF,0
+pet,Seadragon,Aquatic,4.0,7.0,4.0,4.0,7.0,3.0,3.0,5.0,40.0,Freeze,SPECIAL,0
+pet,Seajack,Aquatic,7.0,7.0,3.0,3.0,8.0,4.0,3.0,5.0,20.0,HP Plus,SPECIAL,1
+pet,Gloomoth,Arthropod,3.0,4.0,4.0,7.0,7.0,4.0,7.0,5.0,200.0,Confusion,SPECIAL,0
+pet,Hoppin' Tick,Arthropod,2.0,7.0,2.0,3.0,2.0,4.0,4.0,5.0,120.0,Luck Plus,SPECIAL,0
+pet,Sand Scorpion,Arthropod,8.0,7.0,8.0,3.0,8.0,4.0,4.0,5.0,150.0,ATTK: Plants,ATTK,1
+pet,Silkspitter,Arthropod,3.0,4.0,3.0,3.0,4.0,3.0,7.0,5.0,140.0,DEF: Arthropods,DEF,0
+pet,Stinger Bug,Arthropod,3.0,4.0,2.0,3.0,2.0,4.0,3.0,5.0,100.0,DEF: Poison,DEF,0
+pet,Gray Ox,Beast,7.0,3.0,4.0,3.0,10.0,3.0,3.0,5.0,100.0,ATTK: Reptiles,ATTK,1
+pet,Howler,Beast,8.0,7.0,3.0,3.0,7.0,3.0,3.0,5.0,80.0,Skill Plus,SPECIAL,1
+pet,Molebear,Beast,3.0,3.0,2.0,3.0,3.0,4.0,3.0,5.0,60.0,DEF: Darkness,DEF,0
+pet,Rabite,Beast,3.0,3.0,3.0,3.0,3.0,3.0,3.0,8.0,50.0,HP Recovery,SPECIAL,0
+pet,Teedie,Beast,3.0,3.0,3.0,4.0,4.0,3.0,3.0,5.0,70.0,Paralysis,SPECIAL,0
+pet,Chobin Hood,Demi-human,8.0,10.0,7.0,4.0,10.0,3.0,3.0,5.0,10.0,ATTK: Indirect,ATTK,1
+pet,Goblin,Demi-human,10.0,7.0,8.0,4.0,10.0,3.0,3.0,5.0,10.0,ATTK: Slashing,ATTK,1
+pet,Mad Mallard,Demi-human,7.0,8.0,10.0,3.0,10.0,7.0,3.0,5.0,10.0,Defense Plus,SPECIAL,1
+pet,Narcissos,Demi-human,10.0,8.0,7.0,3.0,10.0,7.0,3.0,5.0,10.0,ATTK: Striking,ATTK,1
+pet,Sahagin,Demi-human,7.0,7.0,7.0,3.0,10.0,7.0,7.0,5.0,10.0,ATTK: Piercing,ATTK,1
+pet,Succubus,Demi-human,3.0,7.0,3.0,10.0,7.0,8.0,10.0,5.0,10.0,HP Drain,SPECIAL,0
+pet,Tomato Man,Demi-human,3.0,4.0,3.0,10.0,10.0,8.0,7.0,5.0,10.0,Flameburst,SPECIAL,0
+pet,Chimera Beast,Demonic,7.0,3.0,7.0,7.0,8.0,8.0,4.0,5.0,750.0,ATTK: Oddities,ATTK,1
+pet,Dark Stalker,Demonic,8.0,7.0,7.0,3.0,7.0,8.0,4.0,5.0,600.0,Darkness,SPECIAL,1
+pet,Fierce Face,Demonic,3.0,3.0,3.0,7.0,4.0,4.0,7.0,5.0,350.0,DEF: Flame Burst,DEF,0
+pet,Imp,Demonic,3.0,4.0,3.0,4.0,3.0,4.0,4.0,5.0,300.0,Bonus XP,SPECIAL,0
+pet,Punkster,Demonic,4.0,4.0,4.0,7.0,7.0,8.0,7.0,5.0,400.0,DEF: Demonics,DEF,0
+pet,Kid Dragon,Dragon,4.0,4.0,4.0,7.0,8.0,7.0,7.0,5.0,500.0,DEF: Breath,DEF,0
+pet,Land Dragon,Dragon,10.0,8.0,10.0,10.0,10.0,10.0,10.0,5.0,5000.0,ATTK: Demonics,ATTK,1
+pet,Sky Dragon,Dragon,8.0,10.0,10.0,10.0,10.0,10.0,10.0,5.0,5000.0,DEF: Dragons,DEF,1
+pet,Denden,Morph,4.0,4.0,8.0,3.0,4.0,3.0,3.0,5.0,100.0,ATTK: Aerials,ATTK,0
+pet,Moldy Goo,Morph,10.0,2.0,3.0,3.0,10.0,7.0,2.0,5.0,80.0,Power Plus,SPECIAL,1
+pet,Shadow Zero,Morph,3.0,7.0,2.0,3.0,3.0,4.0,3.0,5.0,50.0,DEF: Darkness,DEF,0
+pet,Slime,Morph,3.0,2.0,10.0,3.0,8.0,2.0,2.0,5.0,10.0,DEF: Paralysis,DEF,1
+pet,Tezla,Morph,3.0,4.0,3.0,7.0,3.0,4.0,4.0,5.0,60.0,DEF: Morphs,DEF,0
+pet,Beholder,Oddity,2.0,3.0,4.0,8.0,4.0,4.0,10.0,5.0,300.0,DEF: Staring,DEF,0
+pet,Eye Spy,Oddity,2.0,3.0,2.0,7.0,7.0,4.0,7.0,5.0,5.0,DEF: Confusion,DEF,0
+pet,Poto,Oddity,3.0,4.0,3.0,7.0,3.0,7.0,4.0,5.0,150.0,ATTK: Dragons,ATTK,0
+pet,Spiny Cone,Oddity,3.0,3.0,7.0,3.0,3.0,4.0,3.0,5.0,100.0,DEF: Oddities,DEF,0
+pet,Springball,Oddity,3.0,8.0,3.0,3.0,7.0,4.0,7.0,5.0,350.0,Invincible,SPECIAL,0
+pet,Lullabud,Plant,3.0,3.0,3.0,3.0,4.0,3.0,7.0,5.0,30.0,DEF: Plants,DEF,0
+pet,Malboro,Plant,4.0,3.0,4.0,3.0,8.0,3.0,8.0,5.0,60.0,Paralysis,SPECIAL,0
+pet,Mushboom,Plant,4.0,4.0,3.0,3.0,7.0,4.0,3.0,5.0,40.0,Sleep,SPECIAL,0
+pet,Shrieknip,Plant,2.0,2.0,3.0,7.0,4.0,3.0,7.0,5.0,50.0,DEF: Sound Waves,DEF,0
+pet,Wooding,Plant,7.0,4.0,4.0,2.0,8.0,2.0,2.0,5.0,80.0,ATTK: Beasts,ATTK,1
+pet,Chess Knight,Poltergeist,4.0,4.0,3.0,7.0,3.0,7.0,7.0,5.0,250.0,Defense Plus,SPECIAL,0
+pet,Cursed Doll,Poltergeist,3.0,4.0,3.0,4.0,4.0,3.0,4.0,5.0,100.0,DEF: Poltergeists,DEF,0
+pet,Dainslaif,Poltergeist,7.0,8.0,3.0,4.0,7.0,4.0,3.0,5.0,300.0,DEF: Staring,DEF,1
+pet,Polter Box,Poltergeist,10.0,2.0,3.0,3.0,10.0,3.0,3.0,5.0,1000.0,Rare Item,SPECIAL,1
+pet,Basilisk,Reptile,3.0,4.0,4.0,7.0,7.0,3.0,8.0,5.0,600.0,Petrification,SPECIAL,0
+pet,Lizardon,Reptile,4.0,4.0,3.0,3.0,4.0,3.0,3.0,5.0,80.0,Pak'n Choco,SPECIAL,0
+pet,Rattler Boa,Reptile,4.0,7.0,4.0,3.0,7.0,3.0,3.0,5.0,100.0,Poison,SPECIAL,0
+pet,Tonpole,Reptile,3.0,3.0,3.0,3.0,3.0,3.0,4.0,5.0,20.0,DEF: Reptiles,DEF,0
+pet,Tyrranos,Reptile,8.0,3.0,7.0,3.0,10.0,3.0,3.0,5.0,1000.0,ATTK: Arthropods,ATTK,1
+pet,Ape Mummy,Undead,7.0,4.0,3.0,3.0,10.0,3.0,3.0,5.0,15.0,ATTK: Demi,ATTK,1
+pet,Skeleton,Undead,7.0,7.0,4.0,3.0,7.0,3.0,3.0,5.0,20.0,Regeneration,SPECIAL,1
+pet,Skull Beast,Undead,4.0,4.0,3.0,3.0,3.0,2.0,2.0,5.0,10.0,DEF: Undeads,DEF,0
+pet,Specter,Undead,2.0,3.0,3.0,10.0,4.0,4.0,7.0,5.0,300.0,DEF: Freeze,DEF,0
+pet,Zombine,Undead,7.0,3.0,3.0,3.0,8.0,2.0,2.0,5.0,5.0,ATTK: Poison,ATTK,1
